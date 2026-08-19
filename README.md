@@ -2,6 +2,25 @@
 
 > Solução em Excel desenvolvida para organizar cotações, comparar preços e apoiar decisões de compra com mais agilidade e segurança.
 
+## Demonstração
+
+### Comparativo automático
+
+![Comparativo automático da cotação](comparativo-automatico.png)
+
+<details>
+<summary>Ver cadastro dos itens e propostas dos fornecedores</summary>
+
+### Cadastro dos itens
+
+![Cadastro dos itens](cadastro-itens.png)
+
+### Propostas dos fornecedores
+
+![Propostas dos fornecedores](propostas-fornecedores.png)
+
+</details>
+
 ## Visão geral
 
 Este projeto surgiu da necessidade de tornar o processo de cotação de compras mais organizado, flexível e confiável.
